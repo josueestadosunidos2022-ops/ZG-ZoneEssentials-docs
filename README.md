@@ -1,5 +1,27 @@
 # ZoneEssentials
 
+## Current version / Versión actual: 5.0.0-beta7
+
+### English
+
+Replace both JARs. Existing data is unchanged.
+
+- New codex sections for the ZoneNPC guide, ZoneArmario, ZonePerfil and ZoneReferidos. Each one appears only when that mod is installed.
+- Hardcore card (ZoneHardcore) in Game Modes.
+
+### Español
+
+Sustituye los dos JAR. Los datos existentes no cambian.
+
+- Secciones nuevas en el códice para la guía de ZoneNPC, ZoneArmario, ZonePerfil y ZoneReferidos. Cada una aparece solo si ese mod está instalado.
+- Tarjeta Hardcore (ZoneHardcore) en Modos de juego.
+
+[Files on CurseForge / Archivos en CurseForge](https://www.curseforge.com/projects/1738040/files)
+
+## Previous documentation / Documentación anterior
+
+The versions named below are historical. / Las versiones citadas abajo son históricas.
+
 ## 4.5.14 · Minecraft 1.20.1 · Forge · Java 17
 
 ### Español
